@@ -13,7 +13,8 @@ public class Supermarket_database_connect {
         } catch (ClassNotFoundException ex) {
             System.out.println("SQL Server Driver not found!");
             ex.printStackTrace();
-            return null;
+            // Rethrow as SQLException so callers handle the failure explicitly
+            throw new SQLException("JDBC Driver not found: com.microsoft.sqlserver.jdbc.SQLServerDriver", ex);
         }
         Connection conn = DriverManager.getConnection(url, user, password);
         System.out.println("Connected Successfully!");

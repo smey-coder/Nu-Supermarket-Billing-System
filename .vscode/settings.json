@@ -4,5 +4,6 @@
     "java.project.referencedLibraries": [
         "lib/**/*.jar",
         "c:\\java_JDBS\\sqljdbc_12.10\\enu\\jars\\mssql-jdbc-12.10.1.jre11.jar"
-    ]
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
 }
